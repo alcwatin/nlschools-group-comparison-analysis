@@ -1,0 +1,21 @@
+# R / RStudio artifacts
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Knitr / Quarto / LaTeX build clutter
+*_cache/
+*_files/
+*.log
+*.aux
+*.toc
+*.out
+*.synctex.gz
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+~$*.xlsx
+~$*.docx
